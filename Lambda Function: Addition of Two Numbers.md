@@ -21,3 +21,4 @@ print(f(i, j,z))
 <img width="490" height="402" alt="image" src="https://github.com/user-attachments/assets/d72c8ced-1476-4962-80dc-5d558a89a1a3" />
 
 ## Result
+Thus, the python program is successfully verified.
