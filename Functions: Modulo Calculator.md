@@ -25,3 +25,4 @@ print("modulo is", result(a, b))
 
 
 ## Result
+Thus, the python program is successfully verified.
